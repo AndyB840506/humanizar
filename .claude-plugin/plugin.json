@@ -1,0 +1,14 @@
+{
+  "name": "humanizar",
+  "description": "Reescribe texto con señales de IA en español o inglés para el lector humano y el detector; mide cifras antes/después y limpia huellas de PDF/DOCX.",
+  "version": "1.0.0",
+  "author": {
+    "name": "AndyB840506",
+    "url": "https://github.com/AndyB840506"
+  },
+  "homepage": "https://github.com/AndyB840506/humanizar",
+  "repository": "https://github.com/AndyB840506/humanizar",
+  "license": "MIT",
+  "keywords": ["writing", "editing", "humanize", "spanish", "espanol", "ai-detector", "metadata"],
+  "skills": ["./"]
+}

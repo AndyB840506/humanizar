@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "humanizar",
+  "owner": {
+    "name": "AndyB840506",
+    "url": "https://github.com/AndyB840506"
+  },
+  "description": "Instala humanizar como plugin de Claude Code.",
+  "plugins": [
+    {
+      "name": "humanizar",
+      "source": "./",
+      "description": "Reescribe texto con señales de IA en español o inglés para el lector humano y el detector; mide cifras antes/después y limpia huellas de PDF/DOCX.",
+      "license": "MIT",
+      "keywords": ["writing", "editing", "humanize", "spanish", "ai-detector", "metadata"]
+    }
+  ]
+}
