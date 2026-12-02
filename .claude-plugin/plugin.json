@@ -1,7 +1,7 @@
 {
   "name": "humanizar",
   "description": "Reescribe texto con señales de IA en español o inglés para el lector humano y el detector; mide cifras antes/después y limpia huellas de PDF/DOCX.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "AndyB840506",
     "url": "https://github.com/AndyB840506"
